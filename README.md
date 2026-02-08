@@ -17,31 +17,31 @@ https://github.com/FernandaIshida/dev-journey
 * SQLite (development)
 * AWS EC2 (deployment)
 
-1. Running Locally
+## 1. Running Locally
 
-* Clone the repository:
+Clone the repository:
 git clone https://github.com/FernandaIshida/week-1-django-rest.git
 cd week-1-django-rest
 
 
-2. Create and activate a virtual environment:
+## 2. Create and activate a virtual environment:
 
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
 venv\Scripts\activate     # Windows
 
 
-3. Install dependencies:
+## 3. Install dependencies:
 
 pip install -r requirements.txt
 
 
-4. Apply migrations:
+## 4. Apply migrations:
 
 python manage.py migrate
 
 
-5. Run the development server:
+## 5. Run the development server:
 
 python manage.py runserver
 
